@@ -1,0 +1,36 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment and secrets
+.env
+.env.*
+*.local
+
+# Dependency and build output
+node_modules/
+dist/
+build/
+out/
+coverage/
+__pycache__/
+*.pyc
+
+# Large binary media; use git add -f only when intentionally versioning these
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.zip
+*.7z
+*.rar
+
+# Local trial workspace content; remove these rules when intentionally versioning them
+my-ai-knowledge-base/
+qingsan_workspace_seed/
+skills/
+scripts/run-kb-check.cmd
+scripts/run-kb-check.ps1
