@@ -61,7 +61,7 @@ if (-not (Test-Path $handoffDir)) {
 if (-not (Test-Path $handoffFile)) {
     $templatePath = Join-Path $handoffDir "HANDOFF_TEMPLATE.md"
     if (Test-Path $templatePath) {
-        $content = Get-Content $templatePath -Raw
+        $content = Get-Content $templatePath -Raw -Encoding UTF8
         $content = $content.Replace("<task-id>", $TaskId).Replace("<short-name>", $Name)
     }
     else {
@@ -78,4 +78,3 @@ Write-Host "Next:"
 Write-Host "  1. Make the code changes."
 Write-Host "  2. Update $handoffFile."
 Write-Host "  3. Run git status and git diff before committing."
-
